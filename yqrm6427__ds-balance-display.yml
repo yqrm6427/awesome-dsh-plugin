@@ -1,0 +1,7 @@
+url: https://github.com/yqrm6427/ds-balance-display
+name: yqrm6427/ds-balance-display
+category: usage
+description:
+  en: 'Displays DeepSeek balance and usage plus Volcengine Ark Agent Plan quotas for 5-hour, 7-day, and monthly windows in DSH Web.'
+  zh: '在 DSH Web 中显示 DeepSeek 官方余额、今日用量，以及火山方舟 Agent Plan 的 5 小时、7 天和月额度。'
+tarball: https://github.com/yqrm6427/ds-balance-display/releases/download/v0.1.2/ds-balance-display-0.1.2.tgz
